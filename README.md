@@ -1,5 +1,8 @@
 ![banner](pfbanner.png)
 
+This is a alt account;
+My main: [Main](https://foaas.io/bucket/Montrex)
+
 ## 🏫 School rant
 **why does this account exist?** 
 i made it so i don't expose my MAIN to the terrible school network. nice - except i *literally cannot log into it at school* because we can't have our phones or any other device, so **2FA** is just completely fucked. i have to use a portable vault which is both inconvenient and a downgrade in security in my opinion, or just keep the codes in **plain text** - *"yeaahhh, that's the way ms.teach"*. and when i finally get in and try to use git from the terminal i just get errors because every pc in school is windows and i got used to linux. - just feels bad
